@@ -45,14 +45,14 @@ rc<-xegaSummaryPopulation(epop10$pop, epop10$fit, lFxegaGaGene, iter=12)
 
 }
 \seealso{
-Other Population Layer: 
-\code{\link{xegaBestGeneInPopulation}()},
-\code{\link{xegaBestInPopulation}()},
-\code{\link{xegaEvalPopulation}()},
-\code{\link{xegaInitPopulation}()},
-\code{\link{xegaLogEvalsPopulation}()},
-\code{\link{xegaNextPopulation}()},
-\code{\link{xegaObservePopulation}()},
-\code{\link{xegaRepEvalPopulation}()}
+Other Population Layer:
+\code{\link[=xegaBestGeneInPopulation]{xegaBestGeneInPopulation()}},
+\code{\link[=xegaBestInPopulation]{xegaBestInPopulation()}},
+\code{\link[=xegaEvalPopulation]{xegaEvalPopulation()}},
+\code{\link[=xegaInitPopulation]{xegaInitPopulation()}},
+\code{\link[=xegaLogEvalsPopulation]{xegaLogEvalsPopulation()}},
+\code{\link[=xegaNextPopulation]{xegaNextPopulation()}},
+\code{\link[=xegaObservePopulation]{xegaObservePopulation()}},
+\code{\link[=xegaRepEvalPopulation]{xegaRepEvalPopulation()}}
 }
 \concept{Population Layer}

@@ -40,11 +40,11 @@ The-Crankshaft Publishing (2023)
   <https://what-when-how.com/artificial-intelligence/a-comparison-of-cooling-schedules-for-simulated-annealing-artificial-intelligence/>
 }
 \seealso{
-Other Cooling: 
-\code{\link{ExponentialAdditiveCooling}()},
-\code{\link{ExponentialMultiplicativeCooling}()},
-\code{\link{LogarithmicMultiplicativeCooling}()},
-\code{\link{PowerMultiplicativeCooling}()},
-\code{\link{TrigonometricAdditiveCooling}()}
+Other Cooling:
+\code{\link[=ExponentialAdditiveCooling]{ExponentialAdditiveCooling()}},
+\code{\link[=ExponentialMultiplicativeCooling]{ExponentialMultiplicativeCooling()}},
+\code{\link[=LogarithmicMultiplicativeCooling]{LogarithmicMultiplicativeCooling()}},
+\code{\link[=PowerMultiplicativeCooling]{PowerMultiplicativeCooling()}},
+\code{\link[=TrigonometricAdditiveCooling]{TrigonometricAdditiveCooling()}}
 }
 \concept{Cooling}

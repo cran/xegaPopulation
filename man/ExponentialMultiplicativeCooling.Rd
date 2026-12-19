@@ -39,11 +39,11 @@ Kirkpatrick, S., Gelatt, C. D. J, and Vecchi, M. P. (1983):
      <doi:10.1126/science.220.4598.671>
 }
 \seealso{
-Other Cooling: 
-\code{\link{ExponentialAdditiveCooling}()},
-\code{\link{LogarithmicMultiplicativeCooling}()},
-\code{\link{PowerAdditiveCooling}()},
-\code{\link{PowerMultiplicativeCooling}()},
-\code{\link{TrigonometricAdditiveCooling}()}
+Other Cooling:
+\code{\link[=ExponentialAdditiveCooling]{ExponentialAdditiveCooling()}},
+\code{\link[=LogarithmicMultiplicativeCooling]{LogarithmicMultiplicativeCooling()}},
+\code{\link[=PowerAdditiveCooling]{PowerAdditiveCooling()}},
+\code{\link[=PowerMultiplicativeCooling]{PowerMultiplicativeCooling()}},
+\code{\link[=TrigonometricAdditiveCooling]{TrigonometricAdditiveCooling()}}
 }
 \concept{Cooling}

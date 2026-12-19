@@ -23,12 +23,12 @@ The local function name \code{lF$Rmpi$mpi.parLapply()}
              (Code injection).
 }
 \seealso{
-Other Execution Model: 
-\code{\link{MClapply}()},
-\code{\link{MClapplyHet}()},
-\code{\link{PparLapply}()},
-\code{\link{PparLapplyHet}()},
-\code{\link{futureLapply}()},
-\code{\link{futureLapplyHet}()}
+Other Execution Model:
+\code{\link[=MClapply]{MClapply()}},
+\code{\link[=MClapplyHet]{MClapplyHet()}},
+\code{\link[=PparLapply]{PparLapply()}},
+\code{\link[=PparLapplyHet]{PparLapplyHet()}},
+\code{\link[=futureLapply]{futureLapply()}},
+\code{\link[=futureLapplyHet]{futureLapplyHet()}}
 }
 \concept{Execution Model}

@@ -41,12 +41,12 @@ stopCluster(clus)
 
 }
 \seealso{
-Other Execution Model: 
-\code{\link{MClapply}()},
-\code{\link{MClapplyHet}()},
-\code{\link{PparLapplyHet}()},
-\code{\link{futureLapply}()},
-\code{\link{futureLapplyHet}()},
-\code{\link{rmpiLapply}()}
+Other Execution Model:
+\code{\link[=MClapply]{MClapply()}},
+\code{\link[=MClapplyHet]{MClapplyHet()}},
+\code{\link[=PparLapplyHet]{PparLapplyHet()}},
+\code{\link[=futureLapply]{futureLapply()}},
+\code{\link[=futureLapplyHet]{futureLapplyHet()}},
+\code{\link[=rmpiLapply]{rmpiLapply()}}
 }
 \concept{Execution Model}

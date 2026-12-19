@@ -23,9 +23,9 @@ pop5c<-asPipeline(pop5, lFxegaGaGene)
 identical(pop5, pop5c)
 }
 \seealso{
-Other Genetic operator pipelines: 
-\code{\link{asPipeline}()},
-\code{\link{asPipelineG}()},
-\code{\link{xegaRepairPop}()}
+Other Genetic operator pipelines:
+\code{\link[=asPipeline]{asPipeline()}},
+\code{\link[=asPipelineG]{asPipelineG()}},
+\code{\link[=xegaRepairPop]{xegaRepairPop()}}
 }
 \concept{Genetic operator pipelines}

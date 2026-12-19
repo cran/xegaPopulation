@@ -49,12 +49,12 @@ Distributed Processing in R using Futures.”
 The R Journal, 13(2), 208–227. <doi:10.32614/RJ-2021-048>
 }
 \seealso{
-Other Execution Model: 
-\code{\link{MClapply}()},
-\code{\link{MClapplyHet}()},
-\code{\link{PparLapply}()},
-\code{\link{PparLapplyHet}()},
-\code{\link{futureLapplyHet}()},
-\code{\link{rmpiLapply}()}
+Other Execution Model:
+\code{\link[=MClapply]{MClapply()}},
+\code{\link[=MClapplyHet]{MClapplyHet()}},
+\code{\link[=PparLapply]{PparLapply()}},
+\code{\link[=PparLapplyHet]{PparLapplyHet()}},
+\code{\link[=futureLapplyHet]{futureLapplyHet()}},
+\code{\link[=rmpiLapply]{rmpiLapply()}}
 }
 \concept{Execution Model}

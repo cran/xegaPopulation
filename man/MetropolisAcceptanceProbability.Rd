@@ -24,7 +24,7 @@ MetropolisAcceptanceProbability(d=0, beta=1, temperature=10)
 MetropolisAcceptanceProbability(d=1, beta=1, temperature=10)
 }
 \seealso{
-Other Diagnostic: 
-\code{\link{MetropolisTable}()}
+Other Diagnostic:
+\code{\link[=MetropolisTable]{MetropolisTable()}}
 }
 \concept{Diagnostic}

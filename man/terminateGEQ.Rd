@@ -34,12 +34,12 @@ is greater or equal \code{lF$TerminationThreshold()}.
     terminateGEQ(solution, lF)
 }
 \seealso{
-Other Termination Condition: 
-\code{\link{terminateAbsoluteError}()},
-\code{\link{terminateLEQ}()},
-\code{\link{terminatePAC}()},
-\code{\link{terminateRelativeError}()},
-\code{\link{terminateRelativeErrorZero}()},
-\code{\link{terminatedFalse}()}
+Other Termination Condition:
+\code{\link[=terminateAbsoluteError]{terminateAbsoluteError()}},
+\code{\link[=terminateLEQ]{terminateLEQ()}},
+\code{\link[=terminatePAC]{terminatePAC()}},
+\code{\link[=terminateRelativeError]{terminateRelativeError()}},
+\code{\link[=terminateRelativeErrorZero]{terminateRelativeErrorZero()}},
+\code{\link[=terminatedFalse]{terminatedFalse()}}
 }
 \concept{Termination Condition}

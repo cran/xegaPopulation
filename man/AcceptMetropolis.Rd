@@ -15,7 +15,8 @@ AcceptMetropolis(OperatorPipeline, gene, lF)
 }
 \value{
 The new gene if it has at least equal performance as the 
-        old gene else the old gene.
+        old gene. Accept the new gene with a probability P decreasing with 
+        the temperature else accept the old gene.
 }
 \description{
 Change the gene by a genetic operator pipeline.
@@ -35,6 +36,7 @@ The temperature is updated at the end of each generation
 parm<-function(x){function() {return(x)}}
 lFxegaGaGene$Beta<-parm(1)
 lFxegaGaGene$TempK<-parm(10)
+lFxegaGaGene$debug<-parm(FALSE)
 OPpipe1<-function(g, lF){InitGene(lF)}
 g1<-lFxegaGaGene$EvalGene(InitGene(lFxegaGaGene), lFxegaGaGene)
 g2<-AcceptMetropolis(OPpipe1, g1, lFxegaGaGene)
@@ -52,9 +54,9 @@ Kirkpatrick, S., Gelatt, C. D. J, and Vecchi, M. P. (1983):
      <doi:10.1063/1.1699114>
 }
 \seealso{
-Other Acceptance Rule: 
-\code{\link{AcceptBest}()},
-\code{\link{AcceptIVMetropolis}()},
-\code{\link{AcceptNewGene}()}
+Other Acceptance Rule:
+\code{\link[=AcceptBest]{AcceptBest()}},
+\code{\link[=AcceptIVMetropolis]{AcceptIVMetropolis()}},
+\code{\link[=AcceptNewGene]{AcceptNewGene()}}
 }
 \concept{Acceptance Rule}

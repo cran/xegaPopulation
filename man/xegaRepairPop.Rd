@@ -22,9 +22,9 @@ Pipelines with crossover operators with 2 kids
     and returns of population vector of genes of length popsize.
 }
 \seealso{
-Other Genetic operator pipelines: 
-\code{\link{asPipeline}()},
-\code{\link{asPipelineG}()},
-\code{\link{asPipelineID}()}
+Other Genetic operator pipelines:
+\code{\link[=asPipeline]{asPipeline()}},
+\code{\link[=asPipelineG]{asPipelineG()}},
+\code{\link[=asPipelineID]{asPipelineID()}}
 }
 \concept{Genetic operator pipelines}

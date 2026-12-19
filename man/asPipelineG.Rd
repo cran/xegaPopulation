@@ -22,9 +22,9 @@ pop5<-xegaInitPopulation(5, lFxegaGaGene)
 pop5c<-asPipelineG(pop5, lFxegaGaGene)
 }
 \seealso{
-Other Genetic operator pipelines: 
-\code{\link{asPipeline}()},
-\code{\link{asPipelineID}()},
-\code{\link{xegaRepairPop}()}
+Other Genetic operator pipelines:
+\code{\link[=asPipeline]{asPipeline()}},
+\code{\link[=asPipelineID]{asPipelineID()}},
+\code{\link[=xegaRepairPop]{xegaRepairPop()}}
 }
 \concept{Genetic operator pipelines}

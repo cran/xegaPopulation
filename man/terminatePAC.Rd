@@ -50,12 +50,12 @@ By an idea of M. Talagrand we estimate \code{lF$PACopt()}
     terminatePAC(solution, lF)
 }
 \seealso{
-Other Termination Condition: 
-\code{\link{terminateAbsoluteError}()},
-\code{\link{terminateGEQ}()},
-\code{\link{terminateLEQ}()},
-\code{\link{terminateRelativeError}()},
-\code{\link{terminateRelativeErrorZero}()},
-\code{\link{terminatedFalse}()}
+Other Termination Condition:
+\code{\link[=terminateAbsoluteError]{terminateAbsoluteError()}},
+\code{\link[=terminateGEQ]{terminateGEQ()}},
+\code{\link[=terminateLEQ]{terminateLEQ()}},
+\code{\link[=terminateRelativeError]{terminateRelativeError()}},
+\code{\link[=terminateRelativeErrorZero]{terminateRelativeErrorZero()}},
+\code{\link[=terminatedFalse]{terminatedFalse()}}
 }
 \concept{Termination Condition}

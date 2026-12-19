@@ -45,14 +45,14 @@ logevals<-xegaLogEvalsPopulation(epop10$pop, logevals, 1, lFxegaGaGene)
 logevals
 }
 \seealso{
-Other Population Layer: 
-\code{\link{xegaBestGeneInPopulation}()},
-\code{\link{xegaBestInPopulation}()},
-\code{\link{xegaEvalPopulation}()},
-\code{\link{xegaInitPopulation}()},
-\code{\link{xegaNextPopulation}()},
-\code{\link{xegaObservePopulation}()},
-\code{\link{xegaRepEvalPopulation}()},
-\code{\link{xegaSummaryPopulation}()}
+Other Population Layer:
+\code{\link[=xegaBestGeneInPopulation]{xegaBestGeneInPopulation()}},
+\code{\link[=xegaBestInPopulation]{xegaBestInPopulation()}},
+\code{\link[=xegaEvalPopulation]{xegaEvalPopulation()}},
+\code{\link[=xegaInitPopulation]{xegaInitPopulation()}},
+\code{\link[=xegaNextPopulation]{xegaNextPopulation()}},
+\code{\link[=xegaObservePopulation]{xegaObservePopulation()}},
+\code{\link[=xegaRepEvalPopulation]{xegaRepEvalPopulation()}},
+\code{\link[=xegaSummaryPopulation]{xegaSummaryPopulation()}}
 }
 \concept{Population Layer}

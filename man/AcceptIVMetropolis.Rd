@@ -37,6 +37,7 @@ The temperature is updated at the end of each generation
 parm<-function(x){function() {return(x)}}
 lFxegaGaGene$Beta<-parm(1)
 lFxegaGaGene$TempK<-parm(10)
+lFxegaGaGene$debug<-parm(FALSE)
 set.seed(2)
 OPpipe1<-function(g, lF){InitGene(lF)}
 g1<-lFxegaGaGene$EvalGene(InitGene(lFxegaGaGene), lFxegaGaGene)
@@ -55,9 +56,9 @@ A Comparison of Cooling Schedules for Simulated Annealing.
 <URL:https://what-when-how.com/artificial-intelligence/a-comparison-of-cooling-schedules-for-simulated-annealing-artificial-intelligence/>
 }
 \seealso{
-Other Acceptance Rule: 
-\code{\link{AcceptBest}()},
-\code{\link{AcceptMetropolis}()},
-\code{\link{AcceptNewGene}()}
+Other Acceptance Rule:
+\code{\link[=AcceptBest]{AcceptBest()}},
+\code{\link[=AcceptMetropolis]{AcceptMetropolis()}},
+\code{\link[=AcceptNewGene]{AcceptNewGene()}}
 }
 \concept{Acceptance Rule}

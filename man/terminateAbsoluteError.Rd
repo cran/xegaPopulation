@@ -43,12 +43,12 @@ Useful for benchmark functions with known global optima.
     terminateAbsoluteError(solution, lF)
 }
 \seealso{
-Other Termination Condition: 
-\code{\link{terminateGEQ}()},
-\code{\link{terminateLEQ}()},
-\code{\link{terminatePAC}()},
-\code{\link{terminateRelativeError}()},
-\code{\link{terminateRelativeErrorZero}()},
-\code{\link{terminatedFalse}()}
+Other Termination Condition:
+\code{\link[=terminateGEQ]{terminateGEQ()}},
+\code{\link[=terminateLEQ]{terminateLEQ()}},
+\code{\link[=terminatePAC]{terminatePAC()}},
+\code{\link[=terminateRelativeError]{terminateRelativeError()}},
+\code{\link[=terminateRelativeErrorZero]{terminateRelativeErrorZero()}},
+\code{\link[=terminatedFalse]{terminatedFalse()}}
 }
 \concept{Termination Condition}

@@ -44,12 +44,12 @@ popnew<-MClapply(pop, lFxegaGaGene$EvalGene, lFxegaGaGene)
 
 }
 \seealso{
-Other Execution Model: 
-\code{\link{MClapplyHet}()},
-\code{\link{PparLapply}()},
-\code{\link{PparLapplyHet}()},
-\code{\link{futureLapply}()},
-\code{\link{futureLapplyHet}()},
-\code{\link{rmpiLapply}()}
+Other Execution Model:
+\code{\link[=MClapplyHet]{MClapplyHet()}},
+\code{\link[=PparLapply]{PparLapply()}},
+\code{\link[=PparLapplyHet]{PparLapplyHet()}},
+\code{\link[=futureLapply]{futureLapply()}},
+\code{\link[=futureLapplyHet]{futureLapplyHet()}},
+\code{\link[=rmpiLapply]{rmpiLapply()}}
 }
 \concept{Execution Model}

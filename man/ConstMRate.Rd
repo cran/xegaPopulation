@@ -25,7 +25,7 @@ ConstMRate(100, lF)
 ConstMRate(50, lF)
 }
 \seealso{
-Other Rates: 
-\code{\link{ConstCRate}()}
+Other Rates:
+\code{\link[=ConstCRate]{ConstCRate()}}
 }
 \concept{Rates}

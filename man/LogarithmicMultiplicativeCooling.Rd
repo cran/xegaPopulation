@@ -39,11 +39,11 @@ LogarithmicMultiplicativeCooling(0, lF)
 LogarithmicMultiplicativeCooling(2, lF)
 }
 \seealso{
-Other Cooling: 
-\code{\link{ExponentialAdditiveCooling}()},
-\code{\link{ExponentialMultiplicativeCooling}()},
-\code{\link{PowerAdditiveCooling}()},
-\code{\link{PowerMultiplicativeCooling}()},
-\code{\link{TrigonometricAdditiveCooling}()}
+Other Cooling:
+\code{\link[=ExponentialAdditiveCooling]{ExponentialAdditiveCooling()}},
+\code{\link[=ExponentialMultiplicativeCooling]{ExponentialMultiplicativeCooling()}},
+\code{\link[=PowerAdditiveCooling]{PowerAdditiveCooling()}},
+\code{\link[=PowerMultiplicativeCooling]{PowerMultiplicativeCooling()}},
+\code{\link[=TrigonometricAdditiveCooling]{TrigonometricAdditiveCooling()}}
 }
 \concept{Cooling}

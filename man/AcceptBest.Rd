@@ -33,9 +33,9 @@ g2<-AcceptBest(OPpipe1, g1, lFxegaGaGene)
 identical(g1, g2)
 }
 \seealso{
-Other Acceptance Rule: 
-\code{\link{AcceptIVMetropolis}()},
-\code{\link{AcceptMetropolis}()},
-\code{\link{AcceptNewGene}()}
+Other Acceptance Rule:
+\code{\link[=AcceptIVMetropolis]{AcceptIVMetropolis()}},
+\code{\link[=AcceptMetropolis]{AcceptMetropolis()}},
+\code{\link[=AcceptNewGene]{AcceptNewGene()}}
 }
 \concept{Acceptance Rule}

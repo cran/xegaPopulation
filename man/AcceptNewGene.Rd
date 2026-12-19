@@ -26,9 +26,9 @@ g1<-InitGene(lFxegaGaGene)
 AcceptNewGene(id, g1, lFxegaGaGene)
 }
 \seealso{
-Other Acceptance Rule: 
-\code{\link{AcceptBest}()},
-\code{\link{AcceptIVMetropolis}()},
-\code{\link{AcceptMetropolis}()}
+Other Acceptance Rule:
+\code{\link[=AcceptBest]{AcceptBest()}},
+\code{\link[=AcceptIVMetropolis]{AcceptIVMetropolis()}},
+\code{\link[=AcceptMetropolis]{AcceptMetropolis()}}
 }
 \concept{Acceptance Rule}

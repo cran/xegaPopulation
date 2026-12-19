@@ -24,12 +24,12 @@ A boolean function which always returns \code{FALSE}.
    terminatedFalse(1.0, lF)
 }
 \seealso{
-Other Termination Condition: 
-\code{\link{terminateAbsoluteError}()},
-\code{\link{terminateGEQ}()},
-\code{\link{terminateLEQ}()},
-\code{\link{terminatePAC}()},
-\code{\link{terminateRelativeError}()},
-\code{\link{terminateRelativeErrorZero}()}
+Other Termination Condition:
+\code{\link[=terminateAbsoluteError]{terminateAbsoluteError()}},
+\code{\link[=terminateGEQ]{terminateGEQ()}},
+\code{\link[=terminateLEQ]{terminateLEQ()}},
+\code{\link[=terminatePAC]{terminatePAC()}},
+\code{\link[=terminateRelativeError]{terminateRelativeError()}},
+\code{\link[=terminateRelativeErrorZero]{terminateRelativeErrorZero()}}
 }
 \concept{Termination Condition}

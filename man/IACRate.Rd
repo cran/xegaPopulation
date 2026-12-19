@@ -45,7 +45,7 @@ Stanhope, Stephen A. and Daida, Jason M. (1996)
   (ISBN:0-18-201-031-7)
 }
 \seealso{
-Other Adaptive Rates: 
-\code{\link{IAMRate}()}
+Other Adaptive Rates:
+\code{\link[=IAMRate]{IAMRate()}}
 }
 \concept{Adaptive Rates}

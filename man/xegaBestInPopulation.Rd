@@ -60,14 +60,14 @@ xegaBestInPopulation(epop10$pop, epop10$fit, lFxegaGaGene)
 
 }
 \seealso{
-Other Population Layer: 
-\code{\link{xegaBestGeneInPopulation}()},
-\code{\link{xegaEvalPopulation}()},
-\code{\link{xegaInitPopulation}()},
-\code{\link{xegaLogEvalsPopulation}()},
-\code{\link{xegaNextPopulation}()},
-\code{\link{xegaObservePopulation}()},
-\code{\link{xegaRepEvalPopulation}()},
-\code{\link{xegaSummaryPopulation}()}
+Other Population Layer:
+\code{\link[=xegaBestGeneInPopulation]{xegaBestGeneInPopulation()}},
+\code{\link[=xegaEvalPopulation]{xegaEvalPopulation()}},
+\code{\link[=xegaInitPopulation]{xegaInitPopulation()}},
+\code{\link[=xegaLogEvalsPopulation]{xegaLogEvalsPopulation()}},
+\code{\link[=xegaNextPopulation]{xegaNextPopulation()}},
+\code{\link[=xegaObservePopulation]{xegaObservePopulation()}},
+\code{\link[=xegaRepEvalPopulation]{xegaRepEvalPopulation()}},
+\code{\link[=xegaSummaryPopulation]{xegaSummaryPopulation()}}
 }
 \concept{Population Layer}

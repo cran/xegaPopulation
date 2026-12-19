@@ -31,15 +31,15 @@ Current support:
    }
 }
 \seealso{
-Other Configuration: 
-\code{\link{AcceptFactory}()},
-\code{\link{ApplyFactory}()},
-\code{\link{CoolingFactory}()},
-\code{\link{CrossRateFactory}()},
-\code{\link{MutationRateFactory}()},
-\code{\link{TerminationFactory}()},
-\code{\link{checkTerminationFactory}()},
-\code{\link{xegaAsPipelineFactory}()},
-\code{\link{xegaConfiguration}()}
+Other Configuration:
+\code{\link[=AcceptFactory]{AcceptFactory()}},
+\code{\link[=ApplyFactory]{ApplyFactory()}},
+\code{\link[=CoolingFactory]{CoolingFactory()}},
+\code{\link[=CrossRateFactory]{CrossRateFactory()}},
+\code{\link[=MutationRateFactory]{MutationRateFactory()}},
+\code{\link[=TerminationFactory]{TerminationFactory()}},
+\code{\link[=checkTerminationFactory]{checkTerminationFactory()}},
+\code{\link[=xegaAsPipelineFactory]{xegaAsPipelineFactory()}},
+\code{\link[=xegaConfiguration]{xegaConfiguration()}}
 }
 \concept{Configuration}
